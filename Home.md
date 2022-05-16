@@ -6,12 +6,18 @@ There is an array of 8 leds on the shield, each LED is representing a status of 
 
 ## Led status
 
-1. LED 1 : Temperature
-   - If temperature is under 55°C, the LED is green
-   - If temperature is between 55°C and 70°C, LED is orange
-   - If temperature is above 70°C, the LED is red
-2. LED 2 : CPU percent
-   - If CPU load (percent) is under 10%, the LED is green
-   - If CPU load is betwwen 10% and 60%, the LED is orange
+1. LED 1 : Temperature (T)
+
+| Value    |   LED color   |
+|----------|:-------------:|
+| T <= 55°C |  left-aligned |
+| 55°C < T <= 70°C |    centered   |
+| T > 70°C | right-aligned |
+
+
+2. LED 2 : CPU usage (cpu) in %
+
+   - If cpu < 10%, LED is green
+   - If 10% <= cpu < 60%, LED is orange
    - If CPU load is above 60%, the LED is red
 
