@@ -10,7 +10,7 @@ There is an array of 8 leds on the shield, each LED is representing a status of 
 
 | Value    |   LED color   |
 |----------|:-------------:|
-| T <= 55°C |  left-aligned |
+| T <= 55°C |  <span style='background-color:green;'>__</span> |
 | 55°C < T <= 70°C |    centered   |
 | T > 70°C | right-aligned |
 
