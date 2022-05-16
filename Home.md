@@ -8,11 +8,12 @@ There is an array of 8 leds on the shield, each LED is representing a status of 
 
 1. LED 1 : Temperature (T)
 
+
+|| LED 1 : Temperature    ||
 | Value    |   LED color   |
-|| LED  : Temperature    ||
 |----------|:-------------:|
 | T <= 55°C |  Green|
-| 55°C < T <= 70°C |    Orange   |
+| 55°C < T <= 70°C | Orange   |
 | T > 70°C | Red |
 |----------|:-------------:|
 || LED 2 : CPU Usage (%)    ||
